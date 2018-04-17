@@ -1,6 +1,7 @@
 Hardware setup
 
 h3. Lolin NodeMcu v3:
+
 !http://tmi.ovh/deep/images/lolinnodemcuv3_hs.png!
 
 <table>
@@ -15,6 +16,7 @@ h3. Lolin NodeMcu v3:
 
 
 h3. Wemos D1 mini:
+
 !http://tmi.ovh/deep/images/wemosd1mini_hs.png!
 
 <table>
@@ -29,8 +31,10 @@ h3. Wemos D1 mini:
 
 
 h3. Arduino Uno (TO DO):
+
 !http://tmi.ovh/deep/images/arduinouno_hs.png!
 
 
 h3. Arduino nano (TO DO):
+
 !http://tmi.ovh/deep/images/arduinonano_hs.png!
