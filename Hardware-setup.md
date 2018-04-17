@@ -1,4 +1,7 @@
-# Hardware setup
+
+
+
+
 
 ## Lolin NodeMcu v3:
 
@@ -13,6 +16,9 @@
 <tr><td>G</td><td>BLACK</td></tr>
 <tr><td>3V</td><td>RED</td></tr>
 </table>
+
+
+
 
 
 ## Wemos D1 mini:
@@ -31,6 +37,9 @@
 </table>
 
 
+
+
+
 ## Arduino Uno:
 
 <img src="http://tmi.ovh/deep/images/arduinouno_hs.png" width="700px" />
@@ -44,6 +53,10 @@
 <tr><td>GND</td><td>BLACK</td></tr>
 <tr><td>3V3</td><td>RED</td></tr>
 </table>
+
+
+
+
 
 ## Arduino Nano:
 
