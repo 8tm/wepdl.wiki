@@ -4,6 +4,8 @@ To download and install, go to the [[WEPDL github page|https://github.com/tmseth
 
 This wiki is under development!
 
+* [[Prerequisites]]
+* [[Installation]]
 * [[Hardware setup]]
 * [[Library API]]
 * [[Library examples]]
