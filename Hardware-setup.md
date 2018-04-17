@@ -31,11 +31,30 @@
 </table>
 
 
-## Arduino Uno (TO DO):
+## Arduino Uno:
 
 <img src="http://tmi.ovh/deep/images/arduinouno_hs.png" width="700px" />
 
+<table>
+<tr><td>Arduino Uno</td><td>Waveshare EPD 4.3 EPD PINOUT</td></tr>
+<tr><td>3</td><td>BLUE</td></tr>
+<tr><td>2</td><td>YELLOW</td></tr>
+<tr><td>10</td><td>GREEN</td></tr>
+<tr><td>11</td><td>WHITE</td></tr>
+<tr><td>GND</td><td>BLACK</td></tr>
+<tr><td>3V3</td><td>RED</td></tr>
+</table>
 
-## Arduino nano (TO DO):
+## Arduino Nano:
 
 <img src="http://tmi.ovh/deep/images/arduinonano_hs.png" width="700px" />
+
+<table>
+<tr><td>Arduino Nano</td><td>Waveshare EPD 4.3 EPD PINOUT</td></tr>
+<tr><td>D3</td><td>BLUE</td></tr>
+<tr><td>D2</td><td>YELLOW</td></tr>
+<tr><td>D10</td><td>GREEN</td></tr>
+<tr><td>D11</td><td>WHITE</td></tr>
+<tr><td>GND</td><td>BLACK</td></tr>
+<tr><td>3V3</td><td>RED</td></tr>
+</table>
