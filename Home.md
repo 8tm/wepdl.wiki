@@ -1,1 +1,10 @@
-Welcome to the waveshare-epd-library wiki!
+Waveshare-epd-library (WEPDL) Wiki
+
+To download and install, go to the [[WEPDL github page|https://github.com/tmseth/waveshare-epd-library]].
+
+This wiki is under development!
+
+* [[Hardware setup]]
+* [[Library API]]
+* [[Library examples]]
+* [[Troubleshooting]]
