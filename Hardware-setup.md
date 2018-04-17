@@ -2,9 +2,7 @@ Hardware setup
 
 h3. Lolin NodeMcu v3:
 
-
-!http://tmi.ovh/deep/images/lolinnodemcuv3_hs.png!
-
+<img src="http://tmi.ovh/deep/images/lolinnodemcuv3_hs.png" width="500px" />
 
 <table>
 <tr><td>Lolin NodeMcu v3</td><td>Waveshare EPD 4.3 EPD PINOUT</td></tr>
