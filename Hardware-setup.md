@@ -2,7 +2,9 @@ Hardware setup
 
 h3. Lolin NodeMcu v3:
 
+
 !http://tmi.ovh/deep/images/lolinnodemcuv3_hs.png!
+
 
 <table>
 <tr><td>Lolin NodeMcu v3</td><td>Waveshare EPD 4.3 EPD PINOUT</td></tr>
@@ -11,13 +13,15 @@ h3. Lolin NodeMcu v3:
 <tr><td>D7</td><td>GREEN</td></tr>
 <tr><td>D8</td><td>WHITE</td></tr>
 <tr><td>G</td><td>BLACK</td></tr>
-<tr><td>3V</td><td>RED/td></tr>
+<tr><td>3V</td><td>RED</td></tr>
 </table>
 
 
 h3. Wemos D1 mini:
 
+
 !http://tmi.ovh/deep/images/wemosd1mini_hs.png!
+
 
 <table>
 <tr><td>Wemos D1 mini</td><td>Waveshare EPD 4.3 EPD PINOUT</td></tr>
@@ -26,15 +30,17 @@ h3. Wemos D1 mini:
 <tr><td>D7</td><td>GREEN</td></tr>
 <tr><td>D8</td><td>WHITE</td></tr>
 <tr><td>G</td><td>BLACK</td></tr>
-<tr><td>3V3</td><td>RED/td></tr>
+<tr><td>3V3</td><td>RED</td></tr>
 </table>
 
 
 h3. Arduino Uno (TO DO):
 
+
 !http://tmi.ovh/deep/images/arduinouno_hs.png!
 
 
 h3. Arduino nano (TO DO):
+
 
 !http://tmi.ovh/deep/images/arduinonano_hs.png!
