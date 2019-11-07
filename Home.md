@@ -1,6 +1,6 @@
-Waveshare-epd-library (WEPDL) Wiki
+wepdl (Waveshare Electronic Paper Display Library) Wiki
 
-To download and install, go to the [[WEPDL github page|https://github.com/8tm/waveshare-epd-library]].
+To download and install, go to the [[WEPDL github page|https://github.com/8tm/wepdl]].
 
 This wiki is under development!
 
